@@ -24,6 +24,8 @@ brew "ffmpeg"
 brew "fish"
 # GitHub command-line tool
 brew "gh"
+# Sentry CLI, also serves the Sentry MCP server for self-hosted Sentry
+brew "getsentry/tools/sentry"
 # JPEG image codec that aids compression and decompression
 brew "jpeg-turbo"
 # Implementation of the file(1) command
