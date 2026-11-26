@@ -1,0 +1,8 @@
+{{- if .work -}}
+#!/bin/sh
+# Work machines only: registers the local Sentry MCP server (self-hosted Sentry; the CLI login decides which server) for Claude Code.
+# Login is per machine: sentry auth login --url <your Sentry URL>
+command -v claude >/dev/null && command -v sentry >/dev/null || exit 0
+claude mcp remove --scope user sentry >/dev/null 2>&1 || true
+claude mcp add --scope user sentry -- sentry mcp sentry/
+{{ end -}}
