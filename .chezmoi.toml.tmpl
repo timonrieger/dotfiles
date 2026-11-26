@@ -1,6 +1,8 @@
 {{- $gitUser := promptStringOnce . "gitUser" "Git user name" -}}
 {{- $gitEmail := promptStringOnce . "gitEmail" "Git email" -}}
+{{- $work := promptBoolOnce . "work" "Work machine" -}}
 
 [data]
     gitUser = {{ $gitUser | quote }}
     gitEmail = {{ $gitEmail | quote }}
+    work = {{ $work }}
