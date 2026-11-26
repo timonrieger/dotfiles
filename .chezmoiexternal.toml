@@ -1,0 +1,9 @@
+# Sentry's official issue-debugging skill, pulled from its generated Claude Code plugin.
+# Refreshed weekly; `chezmoi apply --refresh-externals` forces it.
+[".claude/skills/sentry-debug-issue"]
+    type = "archive"
+    url = "https://github.com/getsentry/plugin-claude/archive/refs/heads/main.tar.gz"
+    exact = true
+    stripComponents = 3
+    include = ["*/skills/sentry-debug-issue/**"]
+    refreshPeriod = "168h"
