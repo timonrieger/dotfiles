@@ -17,7 +17,7 @@ Turn a noisy queue into a short, ranked list of bugs worth fixing, and archive w
 ## 1. Load the queue
 
 - Default scope: `is:unresolved` in every project of org `sentry`, `lastSeen:-14d`, sorted by frequency, up to about 100 issues. If the user names a project, a time range or a query, use theirs.
-- Prefer the raw-query issue search. The natural-language `search_issues` only works if the MCP server has an LLM key; if it reports that it's unavailable, fall back without comment.
+- Use `search_issues` with Sentry query syntax (`is:unresolved`, `firstSeen:-7d`, `release:latest`). That works without an LLM key on the MCP server; natural-language queries don't.
 - Fetch details for the candidates (culprit, top frames, first and last seen, release, events and users, tags such as `server_name`, `environment`, `release`). That's what you classify on, not the title alone.
 
 ## 2. Classify each issue
