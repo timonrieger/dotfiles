@@ -16,3 +16,6 @@ Library/Application Support/Code/User/chatLanguageModels.json
 # default claude skills
 .claude/skills/synced
 .claude/skills/.trash
+
+# machine-local ssh hosts, included from .ssh/config
+.ssh/config.local

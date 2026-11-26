@@ -1,3 +1,9 @@
+# Includes must come before any Host block. ssh skips files that don't exist.
+# Colima adds this exact line on start if it is missing, so keep it absolute.
+Include {{ .chezmoi.homeDir }}/.colima/ssh_config
+# Machine-local hosts, not managed by chezmoi.
+Include ~/.ssh/config.local
+
 Host *
   AddKeysToAgent yes
   IdentitiesOnly yes
