@@ -1,6 +1,9 @@
 {
-  "theme": "dark",
   "attribution": {
     "pr": ""
+  },
+  "theme": "dark",
+  "enabledPlugins": {
+    "mattpocock-skills@claude-plugins-official": true
   }
 }
