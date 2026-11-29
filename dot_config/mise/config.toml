@@ -111,6 +111,7 @@ mkdir -p \
   obsidian \
   proton/calendar proton/mail proton/pass \
   readwise \
+  runalyze \
   website
 """
 description = "Setup folder structure for cloud backup cache"
