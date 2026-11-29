@@ -112,6 +112,7 @@ mkdir -p \
   proton/calendar proton/mail proton/pass \
   readwise \
   runalyze \
+  garmin \
   website
 """
 description = "Setup folder structure for cloud backup cache"
