@@ -49,7 +49,7 @@ confirm = "Are you sure you want to clean mise cache?"
 hide = true
 
 [tasks."cleanup:mise"]
-run = "mise prune"
+run = "mise prune --yes"
 description = "Prune unused mise tool installations"
 confirm = "Are you sure you want to prune unused mise tool installations?"
 hide = true
